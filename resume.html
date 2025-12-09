@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Resume</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+        }
+        
+        .container {
+            display: flex;
+            min-height: 100vh;
+        }
+        
+        .left-sidebar {
+            width: 35%;
+            background-color: #456276;
+            color: white;
+            padding: 40px 30px;
+        }
+        
+        .profile-photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background-color: #f0f0f0;
+            margin: 0 auto 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .profile-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .section-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 30px 0 15px;
+            text-transform: uppercase;
+            border-bottom: 2px solid white;
+            padding-bottom: 10px;
+        }
+        
+        .summary {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        
+        .skills-list {
+            list-style: none;
+            margin-top: 15px;
+        }
+        
+        .skills-list li {
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        
+        .skills-list strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .hobbies-list {
+            list-style: none;
+            margin-top: 15px;
+        }
+        
+        .hobbies-list li {
+            margin-bottom: 8px;
+            padding-left: 15px;
+            position: relative;
+            font-size: 14px;
+        }
+        
+        .hobbies-list li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+        }
+        
+        .right-content {
+            width: 65%;
+            padding: 40px 50px;
+            background-color: white;
+        }
+        
+        .name {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .name .first-name {
+            color: #456276;
+        }
+        
+        .name .last-name {
+            color: #000;
+        }
+        
+        .contact-info {
+            margin-bottom: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        .contact-item i {
+            width: 30px;
+            color: #333;
+        }
+        
+        .right-content .section-title {
+            color: #456276;
+            font-size: 28px;
+            margin-top: 30px;
+            border-bottom: 2px solid #456276;
+        }
+        
+        .education-item {
+            margin: 20px 0;
+        }
+        
+        .year {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .institution {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .degree {
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+        
+        .cgpa {
+            font-size: 15px;
+            font-weight: bold;
+        }
+        
+        .languages-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .language-item {
+            margin-bottom: 15px;
+        }
+        
+        .language-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        
+        .proficiency-bar {
+            width: 100%;
+            height: 8px;
+            background-color: #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        
+        .proficiency-fill {
+            height: 100%;
+            background-color: #456276;
+        }
+        
+        .proficiency-level {
+            font-size: 14px;
+            color: #666;
+            margin-top: 3px;
+        }
+        
+        .project {
+            margin: 20px 0;
+        }
+        
+        .project-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .project-details {
+            list-style: none;
+        }
+        
+        .project-details li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+            line-height: 1.6;
+        }
+        
+        .project-details li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        
+        @media print {
+            body {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Left Sidebar -->
+        <div class="left-sidebar">
+            <div class="profile-photo">
+                <span style="font-size: 60px; color: #456276;">👤</span>
+            </div>
+            
+            <div class="section-title">SUMMARY</div>
+            <div class="summary">
+                MCA postgraduate with strong knowledge of Core Java, Spring Boot, Hibernate, and MySQL. Skilled in building RESTful APIs and database-driven applications. Seeking an entry-level Java Developer role to apply technical skills and grow in a dynamic software environment.
+            </div>
+            
+            <div class="section-title">SKILLS</div>
+            <ul class="skills-list">
+                <li><strong>• Languages:</strong> Java, SQL</li>
+                <li><strong>• Frameworks:</strong> Spring Boot</li>
+                <li><strong>• Web Technologies:</strong> HTML, CSS</li>
+                <li><strong>• Databases:</strong> MySQL</li>
+                <li><strong>• Tools:</strong> GitHub, Maven, and Postman</li>
+                <li><strong>• IDE:</strong> IntelliJ</li>
+            </ul>
+            
+            <div class="section-title">HOBBIES AND INTERESTS</div>
+            <ul class="hobbies-list">
+                <li>Reading books and articles</li>
+                <li>Art & creative work</li>
+                <li>Watching movies and cinema</li>
+            </ul>
+        </div>
+        
+        <!-- Right Content -->
+        <div class="right-content">
+            <div class="name">
+                <span class="first-name">Tangella</span><br>
+                <span class="last-name">Lakshmidevi</span>
+            </div>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>9731330885</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>tangellalakshmidevi915@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Bengaluru, India 560064</span>
+                </div>
+            </div>
+            
+            <div class="section-title">EDUCATION</div>
+            
+            <div class="education-item">
+                <div class="year">2025</div>
+                <div class="institution">Jain University | Bengaluru, IN-KA</div>
+                <div class="degree">MCA: Computer Applications</div>
+                <div class="cgpa">CGPA: 85%</div>
+            </div>
+            
+            <div class="education-item">
+                <div class="year">2023</div>
+                <div class="institution">Soka Ikada College of Arts and Science For Women's | Chennai, TN</div>
+                <div class="degree">Bachelor of Science: Mathematics</div>
+                <div class="cgpa">CGPA: 74%</div>
+            </div>
+            
+            <div class="education-item">
+                <div class="year">2020</div>
+                <div class="institution">Don Bosco Metrication Higher Secondary School | Chennai, TN</div>
+                <div class="degree">MPC</div>
+                <div class="cgpa">CGPA: 64%</div>
+            </div>
+            
+            <div class="education-item">
+                <div class="year">2018</div>
+                <div class="institution">Don Bosco Metrication Higher Secondary School | Chennai, TN</div>
+                <div class="degree">SSC</div>
+                <div class="cgpa">CGPA: 56%</div>
+            </div>
+            
+            <div class="section-title">LANGUAGES</div>
+            
+            <div class="languages-grid">
+                <div>
+                    <div class="language-item">
+                        <div class="language-header">
+                            <span><strong>Tamil:</strong></span>
+                            <span>C2</span>
+                        </div>
+                        <div class="proficiency-bar">
+                            <div class="proficiency-fill" style="width: 100%"></div>
+                        </div>
+                        <div class="proficiency-level">Proficient</div>
+                    </div>
+                    
+                    <div class="language-item">
+                        <div class="language-header">
+                            <span><strong>Telugu:</strong></span>
+                            <span>B2</span>
+                        </div>
+                        <div class="proficiency-bar">
+                            <div class="proficiency-fill" style="width: 60%"></div>
+                        </div>
+                        <div class="proficiency-level">Upper Intermediate</div>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="language-item">
+                        <div class="language-header">
+                            <span><strong>English:</strong></span>
+                            <span>C2</span>
+                        </div>
+                        <div class="proficiency-bar">
+                            <div class="proficiency-fill" style="width: 100%"></div>
+                        </div>
+                        <div class="proficiency-level">Proficient</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-title">PROJECTS</div>
+            
+            <div class="project">
+                <div class="project-title">Heart Disease Prediction System using AI</div>
+                <ul class="project-details">
+                    <li>Developed a machine learning-based system to predict the likelihood of heart disease based on medical parameters such as age, blood pressure, cholesterol levels, and heart rate.</li>
+                    <li>Implemented algorithms like <strong>Logistic Regression, Random Forest, and SVM</strong> to compare performance and achieve accurate predictions.</li>
+                    <li>Built the application with <strong>Python (Pandas, NumPy, Scikit-learn)</strong> for model development and <strong>Flask/Django</strong> (if used) for deployment.</li>
+                    <li>Designed a simple <strong>user interface</strong> for entering patient details and displaying prediction results.</li>
+                    <li>Enhanced model accuracy by applying <strong>data preprocessing, feature selection, and cross-validation techniques</strong>.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
